@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <h1 id="result"></h1>
+    <h1 id="result2"></h1>
+    <h1 id="result3"></h1>
+    <h1 id="result4"></h1>
+    <h1 id="result5"></h1>
+    <h1 id="result6"></h1>
+    <h1 id="result7"></h1>
+
+    <script>
+
+        var fruits = ["Strawberry", "Apple", "Kiwi", "DragonFruit", "Litchi"]
+        var foods = ["Wheat", "Bajra", "Rice"]
+
+
+        document.getElementById("result").innerHTML = fruits
+        var pop = fruits.pop()
+        document.getElementById("result2").innerHTML = fruits
+           var push = fruits.push("Banana")
+        document.getElementById("result3").innerHTML = fruits
+           var shift = fruits.shift()
+        document.getElementById("result4").innerHTML = fruits
+           var unshift = fruits.unshift("JackFruit")
+        document.getElementById("result5").innerHTML = fruits
+           var splice = fruits.splice(1, 2, "Pasta", "French Fries")
+        document.getElementById("result6").innerHTML = fruits
+
+        var merged = fruits.concat(foods)
+        document.getElementById("result7").innerHTML = merged
+
+    </script>
+</body>
+</html>
